@@ -1,42 +1,33 @@
 # Python
+*.py[cod]
+*$py.class
+*.so
+.Python
+__pycache__/
 *.pyc
-*~
-__pycache__
 
-# Env
-.env
-myvenv/
+# Virtual Environment
 myenv/
 venv/
-env/
 ENV/
+env/
 .venv
-
-# Database
-db.sqlite3
-db.sqlite3-journal
 
 # Django
 *.log
-local_settings.py
+db.sqlite3
+db.sqlite3-journal
 /media
+/staticfiles
+/static
 
-# Static folder at project root
-/static/
+# Environment variables
+.env
+.env.local
 
-# macOS
-._*
-.DS_Store
-.fseventsd
-.Spotlight-V100
-
-# Windows
-Thumbs.db*
-ehthumbs*.db
-[Desktop.ini
-$RECYCLE.BIN/
-
-# Visual Studio
+# IDE
 .vscode/
-.history/
-*.code-workspace
+.idea/
+*.swp
+*.swo
+*~
